@@ -6,7 +6,7 @@ description: Wiki oficial de Erkabrew dedicada al mundo de Eisvirm, su lore, dei
 
 > *"Donde las sombras guardan memoria y cada registro desvela un hilo del mundo."*
 
-Bienvenidos a la **wiki oficial de Erkabrew** dedicada íntegramente a **Eisvirm**. Este espacio reúne el compendio de referencia del escenario: desde los fundamentos del mundo hasta las facciones, el territorio y los relatos que dan forma a sus regiones[cite: 8, 9].
+Bienvenidos a la **wiki oficial de Erkabrew** dedicada íntegramente a **Eisvirm**. Este espacio reúne el compendio de referencia del escenario: desde los fundamentos del mundo hasta las facciones, el territorio y los relatos que dan forma a sus regiones.
 
 ---
 
